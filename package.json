@@ -2,11 +2,35 @@
   "name": "calculator-server",
   "version": "1.0.0",
   "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "tsc && node ./build/index.js",
+    "build": "tsc",
+    "build:server": "tsc --project tsconfig.json",
+    "build:client": "tsc client/client_example_typescript.ts --outDir build/client --target ES2022 --module Node16 --moduleResolution Node16 --strict --esModuleInterop --skipLibCheck",
+    "build:all": "npm run build:server && npm run build:client",
+    "build:full": "node build-script.js",
+    "run:full": "node run-application.js",
+    "test:simple": "node test-simple.js",
+    "example:simple": "node examples/simple-client.js",
+    "example:client": "node examples/client-example.js",
+    "start:server": "node ./build/index.js",
+    "start:client": "node ./build/client/client_example_typescript.js",
+    "inspector": "npx @modelcontextprotocol/inspector node build/index.js",
+    "test-client": "node test-client.js",
+    "test-client-typescript": "npm run build:client && node build/client/client_example_typescript.js",
+    "client": "node client-example.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": ""
+  "description": "",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "typescript": "^5.9.2"
+  }
 }
