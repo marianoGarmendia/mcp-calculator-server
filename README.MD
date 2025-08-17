@@ -109,6 +109,10 @@ npm run test-client-typescript
 | `npm run test:simple` | **Ejecutar cliente de prueba simple** |
 | `npm run test-client-typescript` | Ejecutar cliente de prueba TypeScript |
 | `npm run client` | Ejecutar cliente de ejemplo completo |
+| `npm run example:simple` | Ejecutar cliente simple de ejemplo |
+| `npm run example:client` | Ejecutar cliente completo de ejemplo |
+| `npm run example:quick` | **Ejecutar cliente de ejemplo (rápido)** |
+| `npm run example:run` | **Ejecutar cliente de ejemplo (con build automático)** |
 
 ## 🧮 Funciones Disponibles
 
@@ -262,6 +266,8 @@ El servidor actual usa transporte stdio, que es para uso local. Para desplegar e
 3. **Explora los ejemplos de clientes**: 
    - `npm run example:simple` - Cliente simple
    - `npm run example:client` - Cliente completo
+   - `npm run example:quick` - Cliente de ejemplo (rápido)
+   - `npm run example:run` - Cliente de ejemplo (con build automático)
 4. **Configura en tu cliente MCP preferido**
 5. **¡Disfruta de tu calculadora MCP!**
 

@@ -123,14 +123,14 @@ class MCPClient {
     }
 
     // Llamar una herramienta
-    async callTool(name, arguments) {
+    async callTool(name, args) {
         const message = {
             jsonrpc: "2.0",
             id: this.messageId++,
             method: "tools/call",
             params: {
                 name: name,
-                arguments: arguments
+                arguments: args
             }
         };
         

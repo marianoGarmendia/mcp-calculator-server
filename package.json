@@ -14,6 +14,8 @@
     "test:simple": "node test-simple.js",
     "example:simple": "node examples/simple-client.js",
     "example:client": "node examples/client-example.js",
+    "example:run": "node run-client-example.js",
+    "example:quick": "node run-example-simple.js",
     "start:server": "node ./build/index.js",
     "start:client": "node ./build/client/client_example_typescript.js",
     "inspector": "npx @modelcontextprotocol/inspector node build/index.js",
